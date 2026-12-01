@@ -2,6 +2,8 @@
 
 An interactive calculator that lets couples price their wedding flowers and see, for every piece, the **raw materials** cost and the **Flora Pacifica services** cost as separate numbers, plus setup, delivery, the $8,000 event minimum (before tax) and sales tax.
 
+**Live site (passphrase required):** https://johnlyon-groundfloorindustries.github.io/FP_Calc/
+
 > **Status: private prototype.** All rates are placeholders.
 
 ## Access
